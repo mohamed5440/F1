@@ -1,0 +1,8 @@
+{
+  "name": "فطرة أورجانيكس",
+  "description": "متجر فطرة أورجانيكس الإلكتروني لأجود أنواع العسل الطبيعي النقي والتمور الفاخرة مع نظام اشتراكات شهرية وتوصيل لكافة المحافظات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
